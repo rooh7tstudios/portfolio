@@ -1,16 +1,1 @@
-[
-  {
-    "category": "Cybersecurity",
-    "type": "pdf",
-    "title": "Security Engineering (3rd Edition)",
-    "path": "/library/Cybersecurity/SEv3.pdf",
-    "size_kb": 8935
-  },
-  {
-    "category": "Networking",
-    "type": "pdf",
-    "title": "TCP/IP Illustrated",
-    "path": "/library/Networking/Richard_Stevens-TCP-IP_Illustrated-EN.pdf",
-    "size_kb": 13620
-  }
-]
+[]
