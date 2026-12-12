@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rohit Raj Rajana | Network Security Engineer</title>
+<meta name="description" content="Network security engineer in Saarbrücken, Germany. Five years across enterprise and OT/SCADA networks: firewalls, Zero Trust access, industrial switching." />
+<meta name="theme-color" content="#070A08" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Rohit Raj Rajana | Network Security Engineer" />
+<meta property="og:description" content="Five years securing enterprise and OT/SCADA networks. Based in Saarbrücken, Germany." />
+<meta property="og:url" content="https://rooh7t.pages.dev/" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Rohit Raj Rajana","jobTitle":"Network Security Engineer","url":"https://rooh7t.pages.dev/","address":{"@type":"PostalAddress","addressLocality":"Saarbrücken","addressCountry":"DE"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Illinois Chicago"},{"@type":"CollegeOrUniversity","name":"GITAM University"}],"sameAs":["https://www.linkedin.com/in/rohit7raj/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<script>
+(function(){
+  var r=document.documentElement,t=null,p=null;
+  try{t=localStorage.getItem('theme');p=localStorage.getItem('motion')}catch(e){}
+  if(t!=='dark'&&t!=='light')t='dark';
+  r.setAttribute('data-theme',t);
+  r.classList.add('js');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce&&'IntersectionObserver' in window){
+    r.classList.add('mo');
+    if(p==='paused')r.classList.add('paused');
+    else r.classList.add('boot');
+  }
+})();
+</script>
+<style>
+/* Hallmark · shape: kept · genre: modern-minimal · theme: brand · redesign: polish
+ * paper: oklch(0.15 0.01 160) · accent: oklch(0.93 0.2 125) · display: Archivo · body: IBM Plex Sans · hero: kept · nav: kept · footer: kept · signature: kept
+ * axes: night/Archivo/acid-green · posture: kept · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R3 V3 · weakest: R, the loader, cursor and page wipe stay by request and now hide nothing without script */
+/* Hallmark · waive 38iii · h1 em, once, in the hero · the accented phrase is the locked hero line */
+/* Network operations console. Template palette: near-black ground, one neon-green accent, bone text. Light mode = bone ground, deeper green. */
+:root{
+  --night:#F4F6F2; --panel:#FBFCF9; --panel2:#ECEFE8; --hair:#D7DDD2;
+  --fg:#0B1410; --mut:#4A5A50; --dim:#56655B;
+  --acc:#177232; --acc-ink:#FFFFFF; --acc-soft:rgba(23,114,50,.1);
+  --d:'Archivo','Arial Narrow',system-ui,sans-serif; --s:'IBM Plex Sans',system-ui,sans-serif; --m:'IBM Plex Mono',ui-monospace,monospace;
+  --wrap:min(100% - 2.5rem,72rem); --ease:cubic-bezier(.16,1,.3,1);
+  --hot:#C62828; --mask-ink:#000; --logo-f:none; --print-paper:#F8F9F6; --print-ink:#0B1410;
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --night:#070A08; --panel:#0E1511; --panel2:#121A15; --hair:#223029;
+  --fg:#EAF0EA; --mut:#A7B6AC; --dim:#7D8E84;
+  --acc:#C6FF3D; --acc-ink:#07140A; --acc-soft:rgba(198,255,61,.12);
+  --hot:#FF5A4F;
+  --logo-f:invert(.85);
+  color-scheme:dark;
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --night:#070A08; --panel:#0E1511; --panel2:#121A15; --hair:#223029;
+  --fg:#EAF0EA; --mut:#A7B6AC; --dim:#7D8E84;
+  --acc:#C6FF3D; --acc-ink:#07140A; --acc-soft:rgba(198,255,61,.12); --logo-f:invert(.85); --hot:#FF5A4F; color-scheme:dark;
+}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:17px;scroll-padding-top:5rem;overflow-x:clip;scrollbar-color:var(--hair) var(--night)}
+@media(prefers-reduced-motion:no-preference){html:not(.lenis){scroll-behavior:smooth}}
+body{background:var(--night);color:var(--fg);font-family:var(--s);line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{width:var(--wrap);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-4rem;background:var(--acc);color:var(--acc-ink);padding:.7rem 1rem;border-radius:6px;z-index:400;font-weight:600}
+.skip:focus{top:1rem}
+h1,h2,h3{font-family:var(--d);line-height:1.05;color:var(--fg);text-wrap:balance}
+.mono{font-family:var(--m)}
+.lbl{font-family:var(--m);font-size:.76rem;letter-spacing:.04em;color:var(--dim)}
+.lbl-h{font-family:var(--d);font-weight:600;font-size:1.15rem;letter-spacing:-.01em;margin-bottom:.8rem}
+.role{font-family:var(--s);font-weight:500;font-size:1.05rem;color:var(--fg);margin:-.4rem 0 1rem}
+.sec{padding:clamp(3.4rem,7.5vw,6rem) 0;border-top:1px solid var(--hair)}
+.sec-h{max-width:40rem;margin-bottom:2.8rem}
+.sec-h h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;letter-spacing:-.02em;margin:0 0 .7rem}
+.sec-h p{color:var(--mut)}
+
+/* ── CUSTOM CURSOR (neon dot + action pill) ── */
+.cur{position:fixed;z-index:360;left:0;top:0;display:flex;align-items:center;gap:8px;pointer-events:none;opacity:0;transition:opacity .25s}
+.cur.on{opacity:1}
+.cur i{width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 1.5px var(--night);transition:scale .22s var(--ease)}
+.cur.press i{scale:.55}
+.cur span{margin-top:-6px;padding:4px 8px;border-radius:6px;background:var(--fg);color:var(--night);font:500 12px var(--s);line-height:1;white-space:nowrap;opacity:0;translate:-4px 0;transition:opacity .18s,translate .18s}
+.cur.has-label span{opacity:1;translate:0 0}
+html.has-cur .sec-cur,html.has-cur .sec-cur *{cursor:none}
+.paused .cur,.no-fine .cur{display:none}
+
+/* ── LOADER ── */
+.loader{display:none}
+.boot .loader{display:grid;position:fixed;inset:0;z-index:380;background:var(--night);align-content:center;justify-items:center;gap:1.2rem;padding:2rem}
+.loader-log{font-family:var(--m);font-size:.9rem;color:var(--mut);display:grid;gap:.35rem;min-width:min(22rem,80vw)}
+.loader-log b{color:var(--acc);font-weight:500}
+.loader-log .l{opacity:0}
+.boot .loader-log .l{animation:lin .2s forwards}
+.boot .loader-log .l:nth-child(2){animation-delay:.18s}
+.boot .loader-log .l:nth-child(3){animation-delay:.42s}
+.boot .loader-log .l:nth-child(4){animation-delay:.66s}
+@keyframes lin{to{opacity:1}}
+.loader-bar{width:min(22rem,80vw);height:3px;background:var(--hair);border-radius:2px;overflow:hidden}
+.loader-bar i{display:block;height:100%;background:var(--acc);transform:scaleX(0);transform-origin:left}
+.boot .loader-bar i{animation:lfill .95s var(--ease) forwards}
+@keyframes lfill{to{transform:scaleX(1)}}
+.loader.done{opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+
+/* ── PAGE WIPE (leave transition) ── */
+.wipe{position:fixed;inset:0;z-index:370;background:var(--acc);transform:scaleY(0);transform-origin:50% 100%;pointer-events:none}
+.wipe.go{transform:scaleY(1);transition:transform .45s cubic-bezier(.65,0,.25,1)}
+
+/* ── HEADER ── */
+.hd{position:sticky;top:0;z-index:200;background:color-mix(in srgb,var(--night) 70%,transparent);border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.hd.stuck{background:color-mix(in srgb,var(--night) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom-color:var(--hair)}
+.hd-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.2rem}
+.brand{display:inline-flex;align-items:center;gap:.6rem;font-family:var(--d);font-weight:700;font-size:1.05rem;min-height:44px;color:var(--fg)}
+.brand .glyph{width:16px;height:16px;background:var(--acc);border-radius:3px;flex:none}
+.nav{display:flex;gap:.1rem}
+.nav a{display:inline-flex;align-items:baseline;gap:.45rem;min-height:44px;padding:0 .8rem;font-size:.9rem;color:var(--mut);border-radius:6px;transition:color .2s,background .2s}
+.nav a .n{font-family:var(--m);font-size:.72rem;color:var(--dim)}
+.nav a:hover,.nav a[aria-current]{color:var(--fg)}
+.nav a:hover{background:var(--panel2)}
+.nav a.beyond,.sheet li a.beyond{color:var(--hot);font-family:var(--d);font-weight:500;letter-spacing:.01em}
+.nav a.beyond .n,.sheet li a.beyond .n{color:var(--hot)}
+.nav a.beyond:hover{color:var(--hot);filter:brightness(1.15)}
+.hd-end{display:flex;align-items:center;gap:.1rem}
+.ib{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:none;border:none;border-radius:6px;color:var(--mut);cursor:pointer}
+.ib:hover{color:var(--fg);background:var(--panel2)}
+.theme-b .i-sun{display:none}
+[data-theme="dark"] .theme-b .i-sun{display:block}
+[data-theme="dark"] .theme-b .i-moon{display:none}
+.motion-b{display:none}.mo .motion-b{display:inline-flex}
+.motion-b .i-play{display:none}
+.paused .motion-b .i-play{display:block}.paused .motion-b .i-pause{display:none}
+.cta{display:inline-flex;align-items:center;min-height:42px;padding:0 1.05rem;border-radius:6px;background:var(--acc);color:var(--acc-ink);font-weight:600;font-size:.9rem}
+.cta:hover{filter:brightness(1.05)}
+.burger{display:none}
+@media(max-width:860px){.nav,.hd .cta{display:none}.burger{display:inline-flex}}
+
+/* mobile sheet */
+.sheet{display:none}
+.sheet[open]{display:block;position:fixed;inset:0;z-index:210;background:var(--night);color:var(--fg)}
+.sheet-in{display:flex;flex-direction:column;height:100%;padding:1.2rem 1.4rem 2.4rem}
+.sheet-top{display:flex;justify-content:space-between;align-items:center;min-height:3rem}
+.sheet ul{margin-top:2rem;display:grid;gap:.2rem}
+.sheet li a{display:flex;align-items:baseline;gap:.7rem;padding:.9rem 0;font-family:var(--d);font-weight:700;font-size:1.9rem;border-bottom:1px solid var(--hair)}
+.sheet li a .n{font-family:var(--m);font-size:.9rem;font-weight:400;color:var(--acc)}
+.mo .sheet[open] li{animation:sli .5s var(--ease) calc(60ms + var(--i)*45ms) both}
+@keyframes sli{0%{opacity:0;translate:0 14px}100%{opacity:1;translate:0}}
+
+/* ── BUTTONS ── */
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:50px;padding:0 1.5rem;border-radius:6px;font-weight:600;font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:transform .2s var(--ease),border-color .2s,background .2s}
+.btn-fill{background:var(--acc);color:var(--acc-ink)}
+.btn-fill:hover{transform:translateY(-2px)}
+.btn-line{color:var(--fg);border-color:var(--hair)}
+.btn-line:hover{border-color:var(--acc);transform:translateY(-2px)}
+.btn .drop{overflow:hidden;display:inline-flex}
+.btn:hover .drop svg{animation:drop .6s cubic-bezier(.3,.9,.2,1)}
+@keyframes drop{40%{transform:translateY(20px)}41%{transform:translateY(-20px)}100%{transform:none}}
+
+/* ── HERO ── */
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask-image:radial-gradient(130% 120% at 18% 20%,var(--mask-ink) 30%,transparent 72%);mask-image:radial-gradient(130% 120% at 18% 20%,var(--mask-ink) 30%,transparent 72%)}
+.hero-grid{position:absolute;inset:-200px 0 0 -200px;background-image:radial-gradient(color-mix(in srgb,var(--acc) 30%,transparent) 1px,transparent 1.6px);background-size:24px 24px;opacity:.5}
+.mo .hero-grid{animation:drift 70s linear infinite}
+@keyframes drift{to{transform:translate3d(200px,200px,0)}}
+.hero-log{position:absolute;right:-2%;top:8%;width:min(46%,30rem);font-family:var(--m);font-size:.72rem;line-height:1.9;color:var(--mut);opacity:.1;white-space:pre;-webkit-mask-image:linear-gradient(180deg,transparent,var(--mask-ink) 40%,transparent);mask-image:linear-gradient(180deg,transparent,var(--mask-ink) 40%,transparent)}
+.mo .hero-log{animation:logscroll 40s linear infinite}
+@keyframes logscroll{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+.paused .hero-grid,.paused .hero-log,.paused .dot,.hero-off .hero-grid,.hero-off .hero-log{animation-play-state:paused}
+.hero-in{padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4.2rem);display:grid;gap:2.6rem;grid-template-columns:1fr}
+@media(min-width:940px){.hero-in{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:3.4rem;align-items:center}}
+h1{font-size:clamp(2.1rem,4.1vw,3rem);font-weight:700;letter-spacing:-.035em;margin:1.4rem 0}
+h1 .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+h1 .ln i{display:block;font-style:normal}
+.mo h1 .ln i{translate:0 110%;animation:rise .85s cubic-bezier(.16,.84,.24,1) var(--dl,0ms) both}
+@keyframes rise{to{translate:0 0}}
+h1 em{font-style:normal;color:var(--acc)}
+.lede{font-family:var(--d);font-weight:600;letter-spacing:-.02em;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--mut);max-width:34rem;margin-bottom:1.6rem}
+.badges{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:2rem}
+.badge{display:inline-flex;align-items:center;gap:.55rem;padding:.5rem .9rem;border:1px solid var(--hair);border-radius:999px;font-size:.88rem;color:var(--fg);background:var(--panel)}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 4px var(--acc-soft)}
+.mo .badge .dot{animation:live 2.4s ease-in-out infinite}
+@keyframes live{50%{opacity:.4}}
+.badge.lic{border-color:var(--acc);color:var(--fg);font-weight:600}
+.badge.lic svg{color:var(--acc)}
+
+/* hero portrait as config */
+.pic{position:relative;border:1px solid var(--hair);border-radius:12px;background:var(--panel);overflow:hidden;aspect-ratio:4/5;max-width:24rem;justify-self:center}
+.pic canvas{display:block;width:100%;height:100%}
+.pic-tog{position:absolute;right:.7rem;top:.7rem;z-index:3;display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .7rem;border-radius:6px;border:1px solid var(--hair);background:color-mix(in srgb,var(--night) 70%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);color:var(--fg);font:500 .76rem var(--m);cursor:pointer}
+.pic-tog b{color:var(--acc);font-weight:500}
+.pic-card{position:absolute;left:.7rem;bottom:.7rem;right:.7rem;z-index:3;padding:.7rem .85rem;border-radius:8px;border:1px solid var(--hair);background:color-mix(in srgb,var(--night) 80%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-family:var(--m);font-size:.74rem;color:var(--mut)}
+.pic-card .r1{display:flex;align-items:center;gap:.5rem;color:var(--fg)}
+.pic-card .r1 .g{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+.mo .pic-card .r1 .g{animation:live 2s ease-in-out infinite}
+.pic-card .r2{color:var(--acc);margin:.2rem 0}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.4rem;border-top:1px solid var(--hair);padding-top:1.8rem;margin-top:.5rem}
+.hs .n{display:block;font-family:var(--d);font-weight:700;font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.hs .l{display:block;font-size:.85rem;color:var(--mut);margin-top:.4rem;max-width:11rem}
+
+/* ── MARQUEE ── */
+.marq{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:1.1rem 0;overflow:hidden;background:var(--panel)}
+.marq-head{font-family:var(--m);font-size:.74rem;color:var(--dim);margin-bottom:.6rem}
+.marq-track{display:flex;gap:2.4rem;width:max-content;align-items:center}
+.mo .marq-track{animation:slide 42s linear infinite}
+.paused .marq-track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.marq-track span{font-family:var(--d);font-weight:700;font-size:1.1rem;color:var(--mut);display:inline-flex;align-items:center;gap:2.4rem}
+.marq-track span::after{content:'/';color:var(--acc);opacity:.6}
+
+/* ── WORK EXPERIENCE (sticky deck) ── */
+.deck{display:grid;gap:1.4rem}
+.card{border:1px solid var(--hair);border-radius:12px;background:var(--panel);color:var(--fg);padding:clamp(1.4rem,3vw,2.3rem)}
+@media(min-width:900px){.card{position:sticky;top:calc(5rem + var(--i)*18px)}}
+.card-top{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1.3rem}
+.card-ix{font-family:var(--m);font-size:.78rem;color:var(--dim)}
+.card-zone{font-family:var(--s);font-size:.88rem;font-weight:500;color:var(--acc)}
+.card-grid{display:grid;gap:1.6rem 2.6rem;grid-template-columns:1fr}
+@media(min-width:860px){.card-grid{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+.card h3{font-size:clamp(1.4rem,2.8vw,2rem);letter-spacing:-.02em;margin-bottom:.4rem}
+.card-org{font-family:var(--m);font-size:.82rem;color:var(--mut)}
+.card-meta{font-family:var(--m);font-size:.78rem;color:var(--dim);margin:.2rem 0 1.1rem}
+.pts{display:grid;gap:.55rem;margin-bottom:1.2rem}
+.pts li{position:relative;padding-left:1.15rem;color:var(--mut);font-size:.96rem}
+.pts li::before{content:'';position:absolute;left:0;top:.68em;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips li{font-family:var(--s);font-size:.82rem;color:var(--mut);border:1px solid var(--hair);border-radius:4px;padding:.12rem .55rem}
+.mx{display:grid;gap:1.3rem;align-content:start}
+@media(min-width:860px){.mx{border-left:1px solid var(--hair);padding-left:2.4rem}}
+.mx .fromto{font-family:var(--m);font-size:.74rem;color:var(--dim);display:flex;align-items:center;gap:.5rem;margin-bottom:.3rem}
+.mx .fromto b{color:var(--mut);font-weight:500}
+.mx .fromto .ar{color:var(--acc)}
+.mx .big{font-family:var(--d);font-weight:700;font-size:clamp(2rem,4.4vw,3rem);letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.mx .cap{font-size:.85rem;color:var(--mut);margin-top:.35rem;line-height:1.4}
+
+/* ── ABOUT SCRUB ── */
+.about-st{font-family:var(--d);font-weight:700;font-size:clamp(1.5rem,3.6vw,2.6rem);line-height:1.18;letter-spacing:-.02em;max-width:24em;text-wrap:pretty}
+.about-st .w{color:color-mix(in srgb,var(--fg) 30%,var(--night));transition:color .4s}
+.about-st .w.lit{color:var(--fg)}
+.about-st .w.acc.lit{color:var(--acc)}
+:root:not(.mo) .about-st .w{color:var(--fg)}
+.about-now{margin-top:clamp(2.4rem,5vw,3.6rem);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 2rem;border-top:1px solid var(--hair)}
+.about-now .row{padding:1.1rem 0;border-bottom:1px solid var(--hair)}
+.about-now dt{font-family:var(--m);font-size:.74rem;color:var(--dim);margin-bottom:.3rem}
+.about-now dd{color:var(--fg);font-size:.96rem}
+
+/* ── NUMBERS ── */
+.nums{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.num-c{border:1px solid var(--hair);border-radius:10px;background:var(--panel);padding:1.3rem 1.4rem}
+.num-c .t{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:.9rem}
+.num-c .t .lab{font-size:.9rem;color:var(--mut);font-variant-numeric:tabular-nums}
+.num-c .t .v{font-family:var(--d);font-weight:700;font-size:1.7rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.num-c .track{height:6px;border-radius:3px;background:var(--panel2);overflow:hidden}
+.num-c .track i{display:block;height:100%;background:var(--acc);border-radius:3px;transform:scaleX(var(--v,.5));transform-origin:left}
+.mo .num-c .track i{transform:scaleX(0);transition:transform 1s var(--ease)}
+.mo .num-c.in .track i{transform:scaleX(var(--v,.5))}
+.num-c .ctx{font-family:var(--m);font-size:.74rem;color:var(--dim);margin-top:.7rem;font-variant-numeric:tabular-nums}
+
+/* ── STACK PORT PANEL ── */
+.stack{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:800px){.stack{grid-template-columns:minmax(0,1fr) 20rem;gap:2.4rem;align-items:start}}
+.ports{display:grid;gap:.6rem}
+.pgroup{border:1px solid var(--hair);border-radius:10px;background:var(--panel);overflow:hidden}
+.pgroup>.gl{display:flex;justify-content:space-between;align-items:center;padding:.8rem 1rem;font-family:var(--m);font-size:.78rem;color:var(--mut);border-bottom:1px solid var(--hair)}
+.pgroup>.gl b{color:var(--fg);font-weight:500}
+.prow{display:grid;grid-template-columns:repeat(auto-fill,minmax(5.2rem,1fr));gap:.5rem;padding:.9rem 1rem}
+.key{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;padding:.6rem .7rem;border:1px solid var(--hair);border-radius:7px;background:var(--panel2);color:var(--fg);font:500 .82rem var(--m);cursor:pointer;text-align:left;transition:border-color .2s,transform .2s var(--ease)}
+.key:hover,.key[aria-pressed="true"]{border-color:var(--acc);transform:translateY(-2px)}
+.key .yr{font-size:.68rem;color:var(--acc)}
+.keyinfo{border:1px solid var(--hair);border-radius:10px;background:var(--panel);padding:1.4rem;position:sticky;top:5.5rem;min-height:11rem}
+.keyinfo .ki-k{font-family:var(--m);font-size:.74rem;color:var(--dim)}
+.keyinfo h3{font-size:1.6rem;margin:.4rem 0}
+.keyinfo .ki-y{font-family:var(--d);font-weight:700;font-size:2.2rem;color:var(--acc);line-height:1}
+.keyinfo .ki-y span{font-size:.9rem;color:var(--mut);font-weight:400;font-family:var(--s)}
+.keyinfo p{color:var(--mut);font-size:.92rem;margin-top:.9rem}
+
+/* ── TRACEROUTE (all hops visible) ── */
+.hops{position:relative;display:grid;gap:1rem}
+.hops::before{content:'';position:absolute;left:21px;top:28px;bottom:28px;width:2px;background:var(--hair)}
+.hops::after{content:'';position:absolute;left:21px;top:28px;width:2px;background:var(--acc);height:calc(100% - 56px);transform:scaleY(0);transform-origin:top}
+.mo .hops.run::after{animation:trace 2.4s var(--ease) forwards}
+@keyframes trace{to{transform:scaleY(1)}}
+:root:not(.mo) .hops::after{transform:scaleY(1)}
+.hop{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr);gap:1.1rem;align-items:start;padding:.3rem 0}
+.hop .port{width:44px;height:44px;border-radius:8px;border:1.5px solid var(--hair);background:var(--panel);display:grid;place-items:center;position:relative;z-index:1;transition:border-color .3s,box-shadow .3s}
+.hop .port::after{content:'';width:8px;height:8px;border-radius:50%;background:var(--hair);transition:background .3s,box-shadow .3s}
+.hop.lit .port{border-color:var(--acc)}
+.hop.lit .port::after{background:var(--acc);box-shadow:0 0 8px var(--acc)}
+.hop-main{padding-top:.1rem}
+.hop-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem .8rem}
+.hop-name{font-family:var(--d);font-weight:700;font-size:1.15rem;color:var(--fg)}
+.hop-yr{font-family:var(--m);font-size:.78rem;color:var(--dim)}
+.hop-role{color:var(--mut);font-size:.92rem;margin:.2rem 0 .5rem}
+.hop-key{font-size:.92rem;color:var(--fg)}
+.hop-key b{color:var(--acc);font-weight:600}
+.hop-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.hop-more>div{overflow:hidden;min-height:0;visibility:hidden;transition:visibility 0s .4s}
+.hop.open .hop-more{grid-template-rows:1fr}
+.hop.open .hop-more>div{visibility:visible;transition-delay:0s}
+.hop-more ul{display:grid;gap:.45rem;padding:.9rem 0 .4rem}
+.hop-more li{position:relative;padding-left:1.1rem;color:var(--mut);font-size:.92rem}
+.hop-more li::before{content:'';position:absolute;left:0;top:.68em;width:6px;height:6px;border-radius:50%;border:1.5px solid var(--acc)}
+.hop-exp{display:inline-flex;align-items:center;min-height:44px;margin-top:.1rem;padding:0 .2rem;background:none;border:none;font:500 .78rem var(--m);color:var(--acc);cursor:pointer}
+.hop-exp:hover{text-decoration:underline;text-underline-offset:3px}
+.hop-exp[aria-expanded="true"] .more{display:none}
+.hop-exp:not([aria-expanded="true"]) .less{display:none}
+.bdg{display:inline-flex;align-items:center;gap:.4rem;height:28px;flex:none}
+.bdg .lg{display:inline-flex;align-items:center;justify-content:center;min-width:2.6rem;height:28px;padding:0 .45rem;border:1px solid var(--hair);border-radius:5px;background:var(--panel);color:var(--mut);font:600 .68rem var(--m)}
+.bdg .lg img{height:16px;width:auto;display:block;filter:var(--logo-f)}
+.bdg .lg:has(img.col){padding:0 2px;min-width:3rem}
+.bdg .lg img.col{filter:none;height:24px;border-radius:3px}
+.bdg .fl{width:21px;height:14px;border-radius:2px;box-shadow:0 0 0 1px var(--hair);flex:none}
+
+/* ── PROJECTS ── */
+.projs{display:grid;gap:0;border-top:1px solid var(--hair)}
+.proj{display:grid;gap:.5rem 2rem;grid-template-columns:1fr;padding:1.5rem 0;border-bottom:1px solid var(--hair)}
+@media(min-width:760px){.proj{grid-template-columns:minmax(0,13rem) minmax(0,1fr)}}
+.proj .kind{display:block;font-family:var(--s);font-size:.88rem;color:var(--dim);margin-top:.2rem}
+.proj h3{font-size:1.15rem}
+.proj p{color:var(--mut);font-size:.95rem;margin-bottom:.7rem;max-width:42rem}
+
+/* ── CREDENTIALS ── */
+.two{display:grid;gap:2.4rem 3rem;grid-template-columns:1fr}
+@media(min-width:840px){.two{grid-template-columns:1fr 1fr}}
+.two h3{font-size:1.2rem;margin-bottom:.6rem}
+.rows li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.2rem 1.2rem;padding:.85rem 0;border-top:1px solid var(--hair)}
+.rows .nm{color:var(--fg);font-weight:500}
+.rows small{display:block;color:var(--dim);font-size:.85rem;font-weight:400}
+.st{font-family:var(--s);font-size:.88rem;color:var(--dim)}
+.st.ok{color:var(--acc)}
+
+/* ── CONTACT ── */
+.contact p.lead{font-family:var(--d);font-size:clamp(1.8rem,4.4vw,2.8rem);font-weight:700;letter-spacing:-.02em;line-height:1.1;max-width:20em;margin-bottom:1.8rem;text-wrap:balance}
+.contact .mail{margin-top:1.2rem;font-family:var(--m);font-size:.9rem;color:var(--mut)}
+.contact .mail a{color:var(--fg);border-bottom:1px solid var(--acc)}
+
+.copy{margin-left:.6rem;padding:.25rem .7rem;border:1px solid var(--hair);border-radius:5px;background:var(--panel);color:var(--fg);font:500 .78rem var(--m);cursor:pointer;transition:border-color .2s}
+.copy:hover,.copy.done{border-color:var(--acc);color:var(--acc)}
+/* ── FOOTER with name reveal ── */
+.ft{border-top:1px solid var(--hair);padding-top:clamp(2.4rem,5vw,3.4rem);overflow:hidden}
+.ft-top{display:grid;gap:1.4rem 3rem;grid-template-columns:1fr;margin-bottom:2.4rem}
+@media(min-width:760px){.ft-top{grid-template-columns:1fr auto}}
+.ft-id .l1{font-family:var(--d);font-weight:700;font-size:1.1rem}
+.ft-id .mail{font-family:var(--m);font-size:.85rem;color:var(--mut);margin-top:.3rem}
+.ft-id .mail a{color:var(--fg)}
+.ft-cols{display:flex;flex-wrap:wrap;gap:2.4rem}
+.ft-col{display:grid;gap:.5rem;align-content:start}
+.ft-col .h{font-family:var(--s);font-size:.84rem;font-weight:500;color:var(--dim)}
+.ft-col a{color:var(--mut);font-size:.9rem}
+.ft-col a:hover{color:var(--fg)}
+.ft-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem;padding:1.2rem 0;border-top:1px solid var(--hair);font-family:var(--m);font-size:.76rem;color:var(--dim)}
+.ft-wm{width:100%;overflow:hidden;line-height:.84}
+.ft-word{font-family:var(--d);font-weight:700;letter-spacing:-.045em;color:var(--fg);white-space:nowrap;font-size:calc(100vw/7.4);user-select:none;padding:.02em 0 .08em}
+.ft-ch{position:relative;display:inline-block}
+.ft-ch .real{transition:opacity .2s}
+.ft-ch .code{position:absolute;left:50%;top:50%;translate:-50% -50%;font-family:var(--m);font-size:.42em;font-weight:500;color:var(--acc);opacity:0}
+.mo .ft-word.wait .ft-ch .real{opacity:0}
+.mo .ft-word.wait .ft-ch .code{opacity:1}
+
+/* reveals */
+.js.mo .rv{opacity:0;transform:translate3d(0,16px,0);transition:opacity .7s var(--ease) var(--d,0ms),transform .7s var(--ease) var(--d,0ms)}
+.js.mo .rv.in{opacity:1;transform:none}
+.js.mo.paused .rv{opacity:1;transform:none;transition:none}
+@media print{.hd,.loader,.cur,.wipe,.motion-b,.theme-b,.hero-bg,.marq{display:none}.card{position:static}.js.mo .rv{opacity:1;transform:none}body{background:var(--print-paper);color:var(--print-ink)}}
+@media(prefers-reduced-motion:reduce){.btn,.key,.opt{transition:none}}
+.btn:active,.cta:active,.opt:active,.key:active,.ib:active,.hop:active,.copy:active{transform:translateY(1px) scale(.98)}
+.btn:disabled,.opt:disabled,.key:disabled,.copy:disabled,.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed;transform:none}
+::selection{background:var(--acc);color:var(--acc-ink)}
+input{caret-color:var(--acc)}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<g id="fl-in"><rect width="30" height="7" fill="#FF9933"/><rect y="7" width="30" height="6" fill="#fff"/><rect y="13" width="30" height="7" fill="#138808"/><circle cx="15" cy="10" r="2.4" fill="none" stroke="#000080" stroke-width=".8"/></g>
+<g id="fl-us"><rect width="30" height="20" fill="#fff"/><path d="M0 1.5h30M0 4.5h30M0 7.5h30M0 10.5h30M0 13.5h30M0 16.5h30M0 19.5h30" stroke="#B22234" stroke-width="1.5"/><rect width="13" height="10.5" fill="#3C3B6E"/><path d="M2 2.5h1M5 2.5h1M8 2.5h1M3.5 5.2h1M6.5 5.2h1M9.5 5.2h1M2 8h1M5 8h1M8 8h1" stroke="#fff" stroke-width="1" stroke-linecap="round"/></g>
+</defs></svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-log">
+    <p class="l"><b>$</b> ssh rohit@career --identity ed25519</p>
+    <p class="l">TLS 1.3 handshake <b>ok</b>, cipher verified</p>
+    <p class="l">policy check passed, access <b>granted</b></p>
+  </div>
+  <div class="loader-bar"><i></i></div>
+</div>
+<div class="wipe" id="wipe" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"><i></i><span id="cur-label"></span></div>
+
+<header class="hd" id="hd">
+  <div class="wrap hd-in">
+    <a class="brand" href="#top" data-cur="go home"><span class="glyph"></span>Rohit Raj Rajana</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work" data-cur="open"><span class="n">01</span>Work</a>
+      <a href="#stack" data-cur="open"><span class="n">02</span>Stack</a>
+      <a href="#path" data-cur="open"><span class="n">03</span>Path</a>
+      <a href="#credentials" data-cur="open"><span class="n">04</span>Certs</a>
+      <a href="#projects" data-cur="open"><span class="n">05</span>Projects</a>
+      <a class="beyond" href="more.html" data-wipe data-cur="open"><span class="n">06</span>Beyond work</a>
+    </nav>
+    <div class="hd-end">
+      <button type="button" class="ib motion-b" id="motion-b" aria-pressed="false" aria-label="Pause motion">
+        <svg class="i-pause" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+        <svg class="i-play" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>
+      </button>
+      <button type="button" class="ib theme-b" id="theme-b" aria-label="Switch to light theme">
+        <svg class="i-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="i-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <a class="cta" href="#contact" data-cur="say hello">Get in touch</a>
+      <button type="button" class="ib burger" id="burger" aria-label="Open menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="sheet" id="sheet">
+  <div class="sheet-in">
+    <div class="sheet-top">
+      <span class="brand"><span class="glyph"></span>Menu</span>
+      <button type="button" class="ib" id="sheet-x" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ul>
+      <li style="--i:0"><a href="#work"><span class="n">01</span>Work</a></li>
+      <li style="--i:1"><a href="#stack"><span class="n">02</span>Stack</a></li>
+      <li style="--i:2"><a href="#path"><span class="n">03</span>Path</a></li>
+      <li style="--i:3"><a href="#credentials"><span class="n">04</span>Certs</a></li>
+      <li style="--i:4"><a href="#projects"><span class="n">05</span>Projects</a></li>
+      <li style="--i:5"><a class="beyond" href="more.html" data-wipe><span class="n">06</span>Beyond work</a></li>
+      <li style="--i:6"><a href="#contact"><span class="n">07</span>Contact</a></li>
+    </ul>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero sec-cur" id="hero" aria-labelledby="h-hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-grid"></div>
+    <div class="hero-log" id="hero-log"></div>
+  </div>
+  <div class="wrap hero-in">
+    <div>
+      <h1 id="h-hero">
+        <span class="ln"><i style="--dl:40ms">Keeper of the <em>blinking lights</em>,</i></span>
+        <span class="ln"><i style="--dl:140ms">across enterprise and</i></span>
+        <span class="ln"><i style="--dl:240ms">industrial networks.</i></span>
+      </h1>
+      <p class="role rv">Network security engineer in Saarbrücken, Germany</p>
+      <p class="lede rv">I trust no packet by default.</p>
+      <div class="badges rv">
+        <span class="badge"><span class="dot" aria-hidden="true"></span>Available immediately, no visa sponsorship needed</span>
+        <span class="badge lic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 15h4M15 10h2M15 13h2"/></svg>Class B driving license, Germany</span>
+      </div>
+      <div class="badges rv" style="--d:80ms">
+        <a class="btn btn-fill" href="https://www.linkedin.com/in/rohit7raj/" target="_blank" rel="noopener" data-cur="connect">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"/></svg>
+          Connect on LinkedIn
+        </a>
+        <a class="btn btn-line" href="Rohit_Raj_Rajana_CV.pdf" download="Rohit_Raj_Rajana_CV.pdf" data-cur="get the cv">
+          <span class="drop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg></span>
+          Resume (PDF)
+        </a>
+      </div>
+    </div>
+
+    <div class="rv" style="--d:200ms">
+      <figure class="pic" id="pic">
+        <button type="button" class="pic-tog" id="pic-tog" data-cur="view config"><span class="brace">{ }</span> <b>View config</b></button>
+        <canvas id="pic-cv" width="480" height="600" aria-label="Portrait of Rohit Raj Rajana, drawn from firewall configuration text."></canvas>
+      </figure>
+      <div class="hero-stats">
+        <div class="hs"><span class="n" data-count="5">5</span><span class="l">years across enterprise and OT networks</span></div>
+        <div class="hs"><span class="n" data-count="200" data-suffix="+">200+</span><span class="l">industrial field sites secured</span></div>
+        <div class="hs"><span class="n" data-count="50" data-suffix="+">50+</span><span class="l">firewall policies migrated</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marq" aria-hidden="true">
+  <div class="wrap"><p class="marq-head">Worked with</p></div>
+  <div class="marq-track" id="marq">
+    <span>Chevron</span><span>Bath &amp; Body Works</span><span>Tata Consultancy Services</span><span>Palo Alto NGFW</span><span>Fortinet FortiGate</span><span>Cisco networking</span><span>Aruba ClearPass</span><span>Splunk</span>
+    <span>Chevron</span><span>Bath &amp; Body Works</span><span>Tata Consultancy Services</span><span>Palo Alto NGFW</span><span>Fortinet FortiGate</span><span>Cisco networking</span><span>Aruba ClearPass</span><span>Splunk</span>
+  </div>
+</div>
+
+<!-- WORK EXPERIENCE -->
+<section class="sec sec-cur" id="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <h2 id="h-work">Work experience</h2>
+      <p>One industrial rollout, one enterprise firewall migration and Zero Trust build, one enterprise operations role. Every number comes from the work itself.</p>
+    </div>
+    <div class="deck">
+
+      <article class="card rv" style="--i:0">
+        <div class="card-top"><span class="card-ix">01 / 03</span><span class="card-zone">OT / SCADA</span></div>
+        <div class="card-grid">
+          <div>
+            <h3>Industrial switching across 200+ oil-field sites</h3>
+            <p class="card-org">Confiminds LLC, client: Chevron</p>
+            <p class="card-meta">Colorado, USA, Dec 2024 to Mar 2026</p>
+            <ul class="pts">
+              <li>Replaced unmanaged hardware with Cisco industrial switches and standardized VLAN segmentation, management access and monitoring across the OT/IT boundary.</li>
+              <li>Configured Fortinet FortiGate firewalls from scratch and deployed them at rig sites for secure remote connectivity.</li>
+              <li>Kept baselines and change records audit-ready for 100+ devices in ServiceNow.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>FortiGate</li><li>Cisco industrial switches</li><li>VLAN segmentation</li><li>SCADA</li><li>ServiceNow</li></ul>
+          </div>
+          <div class="mx">
+            <div><p class="big" data-count="200" data-suffix="+">200+</p><p class="cap">field sites upgraded, zero unplanned downtime</p></div>
+            <div><p class="big" data-count="25" data-suffix="%">25%</p><p class="cap">lower mean time to repair, 99%+ SLA</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card rv" style="--i:1">
+        <div class="card-top"><span class="card-ix">02 / 03</span><span class="card-zone">Enterprise / Zero Trust</span></div>
+        <div class="card-grid">
+          <div>
+            <h3>Firewall migration and Zero Trust access for retail</h3>
+            <p class="card-org">Cloud88 Inc, client: Bath &amp; Body Works</p>
+            <p class="card-meta">Chicago, USA, Sep 2023 to Nov 2024</p>
+            <ul class="pts">
+              <li>Migrated 50+ Cisco ASA policies to Palo Alto NGFW with Expedition and YAML automation, upgraded Panorama, and built 20+ site-to-site IPsec VPN tunnels.</li>
+              <li>Designed and deployed ZTNA with Aruba ClearPass (TACACS+/RADIUS) and Palo Alto User-ID and App-ID.</li>
+              <li>Managed firmware and reimaging for 100+ routers and switches in Arista CloudVision.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>Palo Alto NGFW</li><li>Panorama</li><li>Aruba ClearPass</li><li>Arista CVP</li><li>Azure Express Gateway</li></ul>
+          </div>
+          <div class="mx">
+            <div><p class="big" data-count="50" data-suffix="+">50+</p><p class="cap">firewall policies migrated</p></div>
+            <div><p class="big" data-count="40" data-suffix="%">40%</p><p class="cap">fewer unauthorized access attempts</p></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card rv" style="--i:2">
+        <div class="card-top"><span class="card-ix">03 / 03</span><span class="card-zone">Enterprise ops</span></div>
+        <div class="card-grid">
+          <div>
+            <h3>Enterprise LAN/WAN operations</h3>
+            <p class="card-org">Tata Consultancy Services (TCS)</p>
+            <p class="card-meta">Hyderabad, India, Jun 2018 to Jul 2021</p>
+            <ul class="pts">
+              <li>Ran LAN/WAN operations for a large enterprise: switch port provisioning, VLANs, IP address management, and routing and ACL changes.</li>
+              <li>Resolved Tier 1 and Tier 2 incidents (TCP/IP, DNS, DHCP, VLAN, VPN) within ITIL-aligned SLAs.</li>
+              <li>Executed firmware upgrades and change windows with versioned config backups and rollback plans.</li>
+            </ul>
+            <ul class="chips" aria-label="Technologies"><li>LAN/WAN</li><li>Routing &amp; switching</li><li>ACLs</li><li>ITIL</li></ul>
+          </div>
+          <div class="mx">
+            <div><p class="big" data-count="3">3</p><p class="cap">years of enterprise network operations</p></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT (scrub) -->
+<section class="sec sec-cur" id="about" aria-labelledby="h-about">
+  <div class="wrap">
+    <h2 id="h-about" class="lbl-h rv">About</h2>
+    <p class="about-st" id="about-st">I secure the networks that keep a business running, from the office floor to the field site. Five years taught me that segmentation is a feature, Zero Trust is not optional, and a network you cannot explain is a network you cannot defend.</p>
+    <dl class="about-now">
+      <div class="row"><dt>English</dt><dd>C1</dd></div>
+      <div class="row"><dt>German</dt><dd>A2, progressing to B1</dd></div>
+      <div class="row"><dt>Strongest in</dt><dd>Routing and switching, firewalls, OT segmentation and SCADA, Zero Trust</dd></div>
+      <div class="row"><dt>Based in</dt><dd>Saarbrücken, open to relocation across Europe</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section class="sec sec-cur" id="numbers" aria-labelledby="h-nums">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <h2 id="h-nums">The numbers</h2>
+      <p>Each figure comes from a real engagement. Nothing here is rounded up for effect.</p>
+    </div>
+    <div class="nums">
+      <div class="num-c rv" style="--v:1"><div class="t"><span class="lab">Field sites secured</span><span class="v" data-count="200" data-suffix="+">200+</span></div><div class="track"><i></i></div><p class="ctx">Chevron, OT/SCADA</p></div>
+      <div class="num-c rv" style="--v:.4"><div class="t"><span class="lab">Fewer access attempts</span><span class="v" data-count="40" data-suffix="%">40%</span></div><div class="track"><i></i></div><p class="ctx">Bath &amp; Body Works, ZTNA</p></div>
+      <div class="num-c rv" style="--v:.25"><div class="t"><span class="lab">Lower MTTR</span><span class="v" data-count="25" data-suffix="%">25%</span></div><div class="track"><i></i></div><p class="ctx">Chevron, rig sites</p></div>
+      <div class="num-c rv" style="--v:.99"><div class="t"><span class="lab">SLA adherence</span><span class="v" data-count="99" data-suffix="%+">99%+</span></div><div class="track"><i></i></div><p class="ctx">Chevron, field network</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="sec sec-cur" id="stack" aria-labelledby="h-stack">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <h2 id="h-stack">The stack</h2>
+      <p>Point at a unit, or tab across the panel, to see what I used it for.</p>
+    </div>
+    <div class="stack">
+      <div class="ports rv" id="ports" role="group" aria-label="Technology stack">
+        <div class="pgroup"><div class="gl"><b>Routing &amp; switching</b><span>03</span></div><div class="prow">
+          <button class="key" data-k="Cisco IOS" data-u="BGP, OSPF, EIGRP, MPLS, VLANs, STP across enterprise networks." aria-pressed="false"><span>Cisco IOS</span></button>
+          <button class="key" data-k="Cisco network products" data-u="Industrial switches rolled out to 200+ OT field sites." aria-pressed="false"><span>Cisco network products</span></button>
+          <button class="key" data-k="Arista CloudVision" data-u="Fleet firmware and config management for 100+ devices." aria-pressed="false"><span>Arista CVP</span></button>
+        </div></div>
+        <div class="pgroup"><div class="gl"><b>Firewalls</b><span>04</span></div><div class="prow">
+          <button class="key" data-k="Palo Alto NGFW" data-u="Primary enterprise firewall: User-ID, App-ID, Panorama management." aria-pressed="false"><span>Palo Alto</span></button>
+          <button class="key" data-k="FortiGate" data-u="Deployed from scratch across Chevron oil-rig sites for secure remote access." aria-pressed="false"><span>FortiGate</span></button>
+          <button class="key" data-k="Cisco ASA" data-u="Legacy firewall estate I migrated to Palo Alto NGFW." aria-pressed="false"><span>Cisco ASA</span></button>
+          <button class="key" data-k="Panorama" data-u="Central management and policy push for the Palo Alto fleet." aria-pressed="false"><span>Panorama</span></button>
+        </div></div>
+        <div class="pgroup"><div class="gl"><b>OT segmentation &amp; SCADA</b><span>03</span></div><div class="prow">
+          <button class="key" data-k="SCADA" data-u="OT/SCADA network security for the Chevron field estate." aria-pressed="false"><span>SCADA</span></button>
+          <button class="key" data-k="VLAN segmentation" data-u="Standardized VLAN segmentation across the OT/IT boundary." aria-pressed="false"><span>VLANs</span></button>
+          <button class="key" data-k="IEC 62443" data-u="ICS security framework guiding the OT segmentation design." aria-pressed="false"><span>IEC 62443</span></button>
+        </div></div>
+        <div class="pgroup"><div class="gl"><b>Zero Trust &amp; NAC</b><span>03</span></div><div class="prow">
+          <button class="key" data-k="Aruba ClearPass" data-u="NAC with TACACS+/RADIUS, the policy core of the retail ZTNA rollout." aria-pressed="false"><span>ClearPass</span></button>
+          <button class="key" data-k="ZTNA" data-u="Identity-based access: User-ID, App-ID, least privilege per segment." aria-pressed="false"><span>ZTNA</span></button>
+          <button class="key" data-k="RADIUS / TACACS+" data-u="Device and user authentication across the network estate." aria-pressed="false"><span>RADIUS / TACACS+</span></button>
+        </div></div>
+        <div class="pgroup"><div class="gl"><b>Automation &amp; tooling</b><span>03</span></div><div class="prow">
+          <button class="key" data-k="Expedition" data-u="Tooling that automated the ASA-to-Palo-Alto policy migration." aria-pressed="false"><span>Expedition</span></button>
+          <button class="key" data-k="YAML automation" data-u="Used with Expedition in the ASA-to-Palo-Alto policy migration." aria-pressed="false"><span>YAML automation</span></button>
+          <button class="key" data-k="ServiceNow" data-u="Baselines and change records for 100+ devices." aria-pressed="false"><span>ServiceNow</span></button>
+        </div></div>
+        <div class="pgroup"><div class="gl"><b>Cloud &amp; monitoring</b><span>04</span></div><div class="prow">
+          <button class="key" data-k="AWS" data-u="VPC, IAM, Transit Gateway; built a multi-account security baseline." aria-pressed="false"><span>AWS</span></button>
+          <button class="key" data-k="Azure" data-u="Azure Express Gateway and network security groups for DR connectivity." aria-pressed="false"><span>Azure</span></button>
+          <button class="key" data-k="Splunk" data-u="SIEM for network and security event monitoring." aria-pressed="false"><span>Splunk</span></button>
+          <button class="key" data-k="Wireshark" data-u="Packet analysis for diagnosis down to L2/L3." aria-pressed="false"><span>Wireshark</span></button>
+        </div></div>
+      </div>
+      <div class="keyinfo rv" id="keyinfo" style="--d:100ms" aria-live="polite">
+        <p class="ki-k">key 01 of 20</p>
+        <h3 id="ki-name">Cisco IOS</h3>
+                <p id="ki-u">BGP, OSPF, EIGRP, MPLS, VLANs, STP across enterprise networks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER PATH (traceroute) -->
+<section class="sec sec-cur" id="path" aria-labelledby="h-path">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <h2 id="h-path">Career traceroute</h2>
+      <p>Four hops from enterprise operations to industrial security. Every hop shows its key result. Press Detail to open more.</p>
+    </div>
+    <div class="hops rv" id="hops">
+      <article class="hop">
+        <span class="port" aria-hidden="true"></span>
+        <div class="hop-main">
+          <div class="hop-top"><span class="bdg" aria-hidden="true"><span class="lg"><img src="logo-tcs.svg" alt="" width="40" height="16" /></span><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#fl-in"/></svg></span><span class="hop-name">TCS</span><span class="hop-yr">2018 to 2021, Hyderabad, India</span></div>
+          <p class="hop-role">Systems Engineer</p>
+          <p class="hop-key">Three years of enterprise <b>LAN/WAN operations</b> and incident response.</p>
+          <div class="hop-more" id="hm1"><div><ul><li>Switch port provisioning, VLANs, IP address management, routing and ACL changes.</li><li>Tier 1 and Tier 2 incidents within ITIL-aligned SLAs.</li><li>Firmware upgrades with versioned backups and rollback plans.</li></ul></div></div>
+          <button type="button" class="hop-exp" aria-expanded="false" aria-controls="hm1"><span class="more">+ Detail</span><span class="less">&minus; Close</span></button>
+        </div>
+      </article>
+      <article class="hop">
+        <span class="port" aria-hidden="true"></span>
+        <div class="hop-main">
+          <div class="hop-top"><span class="bdg" aria-hidden="true"><span class="lg"><img class="col" src="logo-uic.png" alt="" width="24" height="24" /></span><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#fl-us"/></svg></span><span class="hop-name">UIC</span><span class="hop-yr">2021 to 2023, Chicago, USA</span></div>
+          <p class="hop-role">M.Sc. Management Information Systems</p>
+          <p class="hop-key">Built a multi-account <b>AWS security baseline</b>; GPA 3.71/4.0.</p>
+          <div class="hop-more" id="hm2"><div><ul><li>IAM, KMS, VPC peering, Transit Gateway, CloudTrail.</li><li>Remediated 25+ over-privileged IAM roles.</li></ul></div></div>
+          <button type="button" class="hop-exp" aria-expanded="false" aria-controls="hm2"><span class="more">+ Detail</span><span class="less">&minus; Close</span></button>
+        </div>
+      </article>
+      <article class="hop">
+        <span class="port" aria-hidden="true"></span>
+        <div class="hop-main">
+          <div class="hop-top"><span class="bdg" aria-hidden="true"><span class="lg"><img class="col" src="logo-bbw.png" alt="" width="28" height="16" /></span><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#fl-us"/></svg></span><span class="hop-name">Bath &amp; Body Works</span><span class="hop-yr">2023 to 2024, Chicago, USA</span></div>
+          <p class="hop-role">Network Security Engineer, Cloud88</p>
+          <p class="hop-key">Firewall migration to Palo Alto, then <b>Zero Trust access</b>, with 40% fewer unauthorized attempts.</p>
+          <div class="hop-more" id="hm3"><div><ul><li>50+ ASA policies migrated to Palo Alto NGFW.</li><li>ZTNA with ClearPass, User-ID and App-ID.</li><li>Azure Express Gateway as a DR extension.</li></ul></div></div>
+          <button type="button" class="hop-exp" aria-expanded="false" aria-controls="hm3"><span class="more">+ Detail</span><span class="less">&minus; Close</span></button>
+        </div>
+      </article>
+      <article class="hop">
+        <span class="port" aria-hidden="true"></span>
+        <div class="hop-main">
+          <div class="hop-top"><span class="bdg" aria-hidden="true"><span class="lg"><img class="col" src="logo-chevron.png" alt="" width="16" height="18" /></span><svg class="fl" viewBox="0 0 30 20" aria-hidden="true"><use href="#fl-us"/></svg></span><span class="hop-name">Chevron</span><span class="hop-yr">2024 to 2026, Colorado, USA</span></div>
+          <p class="hop-role">Network Security Engineer, Confiminds</p>
+          <p class="hop-key">OT/SCADA network security: Cisco industrial switch rollout to <b>200+ field sites</b>, zero unplanned downtime.</p>
+          <div class="hop-more" id="hm4"><div><ul><li>FortiGate firewalls configured and deployed at rig sites.</li><li>Cisco industrial switch rollout to 200+ sites.</li><li>Baselines audit-ready for 100+ devices in ServiceNow.</li></ul></div></div>
+          <button type="button" class="hop-exp" aria-expanded="false" aria-controls="hm4"><span class="more">+ Detail</span><span class="less">&minus; Close</span></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="sec sec-cur" id="projects" aria-labelledby="h-proj">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <h2 id="h-proj">Lab and side projects</h2>
+      <p>Labs and self-hosted work, run end to end.</p>
+    </div>
+    <div class="projs">
+      <article class="proj rv"><div><h3>Active Directory attack &amp; defense</h3><span class="kind">Home lab</span></div><div><p>Took over a lab domain controller with Kerberoasting, Pass-the-Hash and NTLM relay, using Nmap, BloodHound and PowerView, then wrote the hardening report that closes each path.</p><ul class="chips"><li>Kerberoasting</li><li>NTLM relay</li><li>BloodHound</li></ul></div></article>
+      <article class="proj rv"><div><h3>AWS multi-account security baseline</h3><span class="kind">Academic, UIC</span></div><div><p>Designed a baseline across IAM, KMS, VPC peering, Transit Gateway and CloudTrail, with least privilege and audit logging. Remediated 25+ over-privileged IAM roles.</p><ul class="chips"><li>AWS</li><li>IAM</li><li>Transit Gateway</li></ul></div></article>
+      <article class="proj rv"><div><h3>OSINT investigations</h3><span class="kind">Independent research</span></div><div><p>Mapped digital footprints and exposure surfaces across social media, breached data and metadata with Maltego, theHarvester and Shodan, and delivered structured threat-intel reports.</p><ul class="chips"><li>Maltego</li><li>theHarvester</li><li>Shodan</li></ul></div></article>
+      <article class="proj rv"><div><h3>Self-hosted infrastructure</h3><span class="kind">Home lab</span></div><div><p>A ZimaBlade 7700 on Debian and CasaOS, run like a small production estate: Tailscale for private access, Pi-hole for DNS filtering, Portainer and Watchtower for container operations, and an n8n environment hardened with CrowdSec and a Docker socket proxy that limits the daemon to least privilege.</p><ul class="chips"><li>Docker</li><li>Tailscale</li><li>CrowdSec</li><li>Pi-hole</li></ul></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="sec sec-cur" id="credentials" aria-labelledby="h-cred">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <h2 id="h-cred">Certifications and education</h2>
+    </div>
+    <div class="two">
+      <div class="rv">
+        <h3>Certifications</h3>
+        <ul class="rows">
+          <li><span class="nm">Cisco Certified Network Associate<small>Cisco</small></span><span class="st ok">Earned</span></li>
+          <li><span class="nm">AWS Certified Cloud Practitioner<small>Amazon Web Services</small></span><span class="st ok">Earned</span></li>
+          <li><span class="nm">Google Cybersecurity Certificate<small>Google</small></span><span class="st ok">Earned</span></li>
+          <li><span class="nm">Practical Junior Penetration Tester<small>TCM Security</small></span><span class="st ok">Earned</span></li>
+          <li><span class="nm">Fortinet NSE<small>Fortinet</small></span><span class="st">In progress</span></li>
+          <li><span class="nm">CompTIA Security+<small>CompTIA</small></span><span class="st">In progress</span></li>
+          <li><span class="nm">Azure Network Engineer Associate (AZ-700)<small>Microsoft</small></span><span class="st">In progress</span></li>
+        </ul>
+      </div>
+      <div class="rv">
+        <h3>Education</h3>
+        <ul class="rows">
+          <li><span class="nm">M.Sc. Cybersecurity, Network Security<small>Saarland University, Germany</small></span><span class="st">From Oct 2026</span></li>
+          <li><span class="nm">M.Sc. Management Information Systems<small>University of Illinois Chicago, USA, GPA 3.71/4.0</small></span><span class="st">2023</span></li>
+          <li><span class="nm">B.Tech. Computer Science &amp; Engineering<small>GITAM University, India</small></span><span class="st">2018</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec sec-cur contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap">
+    <h2 id="h-contact" class="lbl-h rv">Contact</h2>
+    <p class="lead rv">Hiring for network or OT security? LinkedIn is the fastest way to reach me.</p>
+    <div class="badges rv">
+      <a class="btn btn-fill" href="https://www.linkedin.com/in/rohit7raj/" target="_blank" rel="noopener" data-cur="connect">Connect on LinkedIn</a>
+      <a class="btn btn-line" href="Rohit_Raj_Rajana_CV.pdf" download="Rohit_Raj_Rajana_CV.pdf" data-cur="get the cv">Resume (PDF)</a>
+    </div>
+    <p class="mail rv">Email: <a href="mailto:rohit7rajana@gmail.com">rohit7rajana@gmail.com</a> <button type="button" class="copy" data-copy="rohit7rajana@gmail.com" data-cur="copy">Copy</button></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft sec-cur">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-id">
+        <p class="l1">Rohit Raj Rajana</p>
+        <p class="mail">Network security, <a href="mailto:rohit7rajana@gmail.com">rohit7rajana@gmail.com</a></p>
+      </div>
+      <nav class="ft-cols" aria-label="Footer">
+        <div class="ft-col"><span class="h">Site</span><a href="#work">Work</a><a href="#stack">Stack</a><a href="#path">Path</a><a href="#contact">Contact</a></div>
+        <div class="ft-col"><span class="h">Beyond work</span><a href="more.html" data-wipe data-cur="open">About me</a><a href="more.html" data-wipe data-cur="open">Books &amp; store</a><a href="more.html" data-wipe data-cur="open">Homelab</a></div>
+        <div class="ft-col"><span class="h">Elsewhere</span><a href="https://www.linkedin.com/in/rohit7raj/" target="_blank" rel="noopener" data-cur="open">LinkedIn ↗</a></div>
+      </nav>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="ft-meta">
+      <span>Saarbrücken local time: <span id="clock">--:--</span></span>
+      <span>© 2026 Rohit Raj Rajana. Built by hand.</span>
+    </div>
+  </div>
+  <div class="wrap ft-wm"><p class="ft-word" id="ft-word" aria-label="Rohit Raj Rajana">Rohit Raj Rajana</p></div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var mo=root.classList.contains('mo');
+  var $=function(s,c){return(c||document).querySelector(s)};
+  var $$=function(s,c){return[].slice.call((c||document).querySelectorAll(s))};
+  var paused=root.classList.contains('paused');
+
+  var loader=$('#loader');
+  if(root.classList.contains('boot')){
+    setTimeout(function(){loader.classList.add('done');root.classList.remove('boot')},1050);
+  }else if(loader){loader.style.display='none'}
+
+  var tb=$('#theme-b');
+  function tlab(){tb.setAttribute('aria-label',root.getAttribute('data-theme')==='dark'?'Switch to light theme':'Switch to dark theme')}
+  tlab();
+  tb.addEventListener('click',function(){
+    var n=root.getAttribute('data-theme')==='dark'?'light':'dark';
+    root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}
+    tlab();drawPic();
+  });
+
+  var sheet=$('#sheet'),burger=$('#burger');
+  function openSheet(o){sheet.toggleAttribute('open',o);burger.setAttribute('aria-expanded',o?'true':'false');document.body.style.overflow=o?'hidden':''}
+  burger.addEventListener('click',function(){openSheet(true)});
+  $('#sheet-x').addEventListener('click',function(){openSheet(false)});
+  sheet.addEventListener('click',function(e){if(e.target.closest('a'))openSheet(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.hasAttribute('open'))openSheet(false)});
+
+  var hd=$('#hd');
+  function hs(){hd.classList.toggle('stuck',window.scrollY>8)}
+  hs();window.addEventListener('scroll',hs,{passive:true});
+  var navlinks=$$('.nav a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){
+      if(x.isIntersecting)navlinks.forEach(function(l){l.toggleAttribute('aria-current',l.getAttribute('href')==='#'+x.target.id)});
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    navlinks.forEach(function(l){var s=$(l.getAttribute('href'));if(s)io.observe(s)});
+  }
+
+  var logEl=$('#hero-log');
+  if(logEl){
+    var lines=['set security policy from trust to untrust','  match source-address any','  then permit application junos-https','commit confirmed 2','interface ge-0/0/1 unit 0 vlan-id 20','show security flow session summary','set firewall filter OT-SEG term deny','ztna: posture check PASS · device trusted','traceroute 10.4.22.1 · 6 hops · 14ms'];
+    var t='';for(var i=0;i<6;i++)t+=lines.join('\n')+'\n';logEl.textContent=t;
+  }
+
+  var cv=$('#pic-cv'),ctx=cv&&cv.getContext('2d'),showCode=false;
+  var cfgText=('interface GigabitEthernet0/1 switchport mode trunk vlan 10,20,30 '+
+    'set security zones security-zone OT interfaces ge-0/0/2 '+
+    'policy permit app https from trust to dmz commit '+
+    'config firewall policy edit 42 set srcintf port1 set action accept '+
+    'ztna posture compliant user-id app-id least-privilege segment ok '+
+    'fortigate# diagnose sys session clear bgp neighbor 10.0.0.1 up ').repeat(8);
+  function drawPic(){
+    if(!ctx)return;
+    var W=cv.width,H=cv.height;
+    var cs=getComputedStyle(root);
+    var bg=cs.getPropertyValue('--panel').trim()||'#0e1511';
+    var acc=cs.getPropertyValue('--acc').trim()||'#C6FF3D';
+    var fg=cs.getPropertyValue('--mut').trim()||'#889';
+    ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+    ctx.font='13px "IBM Plex Mono",monospace';ctx.textBaseline='top';
+    var cols=Math.floor(W/8),rows=Math.floor(H/15),ci=0;
+    for(var r=0;r<rows;r++){
+      for(var c=0;c<cols;c++){
+        var x=c*8,y=r*15;
+        var dx=(x-W*0.5)/(W*0.42), dy=(y-H*0.42)/(H*0.34);
+        var d=dx*dx+dy*dy;
+        var lit=d<1;
+        var ch=cfgText[ci%cfgText.length];ci++;
+        if(ch===' '){continue}
+        if(showCode){ctx.fillStyle=lit?acc:fg;ctx.globalAlpha=lit?0.9:0.35}
+        else{ctx.fillStyle=lit?acc:bg;ctx.globalAlpha=lit?(1-d*0.6):0}
+        ctx.fillText(ch,x,y);
+      }
+    }
+    ctx.globalAlpha=1;
+  }
+  drawPic();
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawPic);
+  requestAnimationFrame(function(){requestAnimationFrame(drawPic)});
+  var mq=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');
+  if(mq&&mq.addEventListener)mq.addEventListener('change',drawPic);
+  var picTog=$('#pic-tog');
+  if(picTog){picTog.addEventListener('click',function(){showCode=!showCode;picTog.querySelector('b').textContent=showCode?'View photo':'View config';drawPic()})}
+  var pic=$('#pic');
+  if(pic){pic.addEventListener('pointerenter',function(){if(!showCode){showCode=true;drawPic()}});pic.addEventListener('pointerleave',function(){if(showCode&&picTog.querySelector('b').textContent==='View config'){showCode=false;drawPic()}})}
+
+  function clock(){var el=$('#clock');if(!el)return;try{el.textContent=new Date().toLocaleTimeString('en-GB',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'})+' CET'}catch(e){el.textContent=new Date().toTimeString().slice(0,5)}}
+  clock();setInterval(clock,30000);
+
+  $$('.copy').forEach(function(b){b.addEventListener('click',function(){
+    var a=b.getAttribute('data-copy');
+    function ok(){b.textContent='Copied';b.classList.add('done');setTimeout(function(){b.textContent='Copy';b.classList.remove('done')},1800)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(a).then(ok,function(){})}
+  })});
+
+  var keys=$$('.key'),kiName=$('#ki-name'),kiU=$('#ki-u'),kiK=$('.ki-k');
+  function showKey(b,i){keys.forEach(function(k){k.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');
+    kiName.textContent=b.dataset.k;kiU.textContent=b.dataset.u;
+    kiK.textContent='key '+String(i+1).padStart(2,'0')+' of '+keys.length;}
+  keys.forEach(function(b,i){b.addEventListener('click',function(){showKey(b,i)});b.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')showKey(b,i)})});
+
+  $$('.hop-exp').forEach(function(b){b.addEventListener('click',function(){var on=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',on?'false':'true');b.closest('.hop').classList.toggle('open',!on)})});
+
+  if(!mo){
+    $$('.hop').forEach(function(h){h.classList.add('lit')});
+    return;
+  }
+
+  var mb=$('#motion-b');
+  function applyPause(){mb.setAttribute('aria-pressed',paused?'true':'false');mb.setAttribute('aria-label',paused?'Play motion':'Pause motion')}
+  mb.addEventListener('click',function(){paused=!paused;root.classList.toggle('paused',paused);try{localStorage.setItem('motion',paused?'paused':'on')}catch(e){}applyPause()});
+  applyPause();
+
+  var groups=new Map();
+  $$('.rv').forEach(function(el){var p=el.parentElement,n=groups.get(p)||0;groups.set(p,n+1);if(!el.style.getPropertyValue('--d'))el.style.setProperty('--d',Math.min(n,6)*70+'ms')});
+  var rio=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');rio.unobserve(x.target)}})},{threshold:.08,rootMargin:'0px 0px -5% 0px'});
+  $$('.rv').forEach(function(el){rio.observe(el)});
+
+  $$('[data-count]').forEach(function(el){
+    var tgt=parseInt(el.getAttribute('data-count'),10),suf=el.getAttribute('data-suffix')||'';
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(!x.isIntersecting)return;io.disconnect();if(paused){el.textContent=tgt+suf;return}
+      var t0=performance.now(),d=1000;(function st(t){var p=Math.min(1,(t-t0)/d),e=1-Math.pow(1-p,3);el.textContent=Math.round(tgt*e)+suf;if(p<1)requestAnimationFrame(st)})(t0);
+    })},{threshold:.6});
+    io.observe(el);
+  });
+
+  var nio=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');nio.unobserve(x.target)}})},{threshold:.4});
+  $$('.num-c').forEach(function(c){nio.observe(c)});
+
+  var st=$('#about-st');
+  if(st){
+    var txt=st.textContent;st.textContent='';
+    var accWords=['segmentation','Zero','Trust','defend'];
+    txt.split(/(\s+)/).forEach(function(tok){
+      if(/^\s+$/.test(tok)){st.appendChild(document.createTextNode(tok));return}
+      var s=document.createElement('span');s.className='w';s.textContent=tok;
+      if(accWords.some(function(a){return tok.indexOf(a)===0}))s.classList.add('acc');
+      st.appendChild(s);
+    });
+    var ws=$$('.w',st);
+    function scrub(){
+      if(paused){ws.forEach(function(w){w.classList.add('lit')});return}
+      var r=st.getBoundingClientRect(),vh=innerHeight;
+      var p=(vh*0.85-r.top)/(r.height+vh*0.3);p=Math.max(0,Math.min(1,p));
+      var n=Math.round(p*ws.length);
+      ws.forEach(function(w,i){w.classList.toggle('lit',i<n)});
+    }
+    window.addEventListener('scroll',scrub,{passive:true});scrub();
+  }
+
+  var hops=$('#hops');
+  if(hops){
+    var tio=new IntersectionObserver(function(en){if(!en[0].isIntersecting)return;tio.disconnect();
+      if(paused){hops.classList.add('run');$$('.hop',hops).forEach(function(h){h.classList.add('lit')});return}
+      hops.classList.add('run');
+      $$('.hop',hops).forEach(function(h,i){setTimeout(function(){h.classList.add('lit')},300+i*560)});
+    },{threshold:.35});
+    tio.observe(hops);
+  }
+
+  var fw=$('#ft-word');
+  if(fw){
+    var label=fw.getAttribute('aria-label');
+    fw.textContent='';
+    var glyphs='0123456789ABCDEF:/.';
+    [].forEach.call(label,function(ch){
+      if(ch===' '){fw.appendChild(document.createTextNode(' '));return}
+      var w=document.createElement('span');w.className='ft-ch';
+      var real=document.createElement('span');real.className='real';real.textContent=ch;
+      var code=document.createElement('span');code.className='code';code.textContent=glyphs[Math.floor(Math.random()*glyphs.length)];
+      w.appendChild(real);w.appendChild(code);fw.appendChild(w);
+    });
+    var chs=$$('.ft-ch',fw);
+    var fio=new IntersectionObserver(function(en){if(!en[0].isIntersecting)return;fio.disconnect();
+      if(paused)return;
+      fw.classList.add('wait');
+      chs.forEach(function(w,i){
+        var code=$('.code',w),rounds=0,iv=setInterval(function(){
+          code.textContent=glyphs[Math.floor(Math.random()*glyphs.length)];
+          if(++rounds>3+i%3){clearInterval(iv);w.querySelector('.real').style.opacity='1';w.querySelector('.code').style.opacity='0';if(i===chs.length-1)fw.classList.remove('wait')}
+        },60+i*8);
+      });
+    },{threshold:.3});
+    fio.observe(fw);
+  }
+
+  var cur=$('#cur'),curLabel=$('#cur-label');
+  var fine=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if(fine){
+    root.classList.add('has-cur');
+    var cx=0,cy=0,tx=0,ty=0,raf=null,seen=false;
+    document.addEventListener('pointermove',function(e){
+      tx=e.clientX;ty=e.clientY;
+      if(!seen){seen=true;cx=tx;cy=ty;cur.classList.add('on')}
+      var hot=e.target.closest&&e.target.closest('[data-cur],a,button,summary');
+      var lab=hot&&hot.getAttribute&&hot.getAttribute('data-cur');
+      if(lab){curLabel.textContent=lab;cur.classList.add('has-label')}
+      else cur.classList.remove('has-label');
+      if(!raf)raf=requestAnimationFrame(tick);
+    },{passive:true});
+    document.addEventListener('pointerdown',function(){cur.classList.add('press')});
+    document.addEventListener('pointerup',function(){cur.classList.remove('press')});
+    document.addEventListener('pointerleave',function(){cur.classList.remove('on');seen=false});
+    function tick(){raf=null;if(paused)return;cx+=(tx-cx)*.22;cy+=(ty-cy)*.22;cur.style.transform='translate3d('+cx.toFixed(1)+'px,'+cy.toFixed(1)+'px,0)';if(Math.abs(tx-cx)>.4||Math.abs(ty-cy)>.4)raf=requestAnimationFrame(tick)}
+  }else{root.classList.add('no-fine')}
+
+  var wipe=$('#wipe');
+  $$('a[data-wipe]').forEach(function(a){a.addEventListener('click',function(e){
+    if(paused||e.metaKey||e.ctrlKey||e.shiftKey)return;
+    e.preventDefault();wipe.classList.add('go');setTimeout(function(){location.href=a.href},450);
+  })});
+  window.addEventListener('pageshow',function(e){if(e.persisted)wipe.classList.remove('go')});
+})();
+</script>
+</body>
+</html>
